@@ -1,0 +1,145 @@
+Remove default spacing
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Background */
+body{
+    background:#d9d9d9;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:40px;
+    font-family: "Times New Roman", serif;
+    line-height:1.2;
+}
+
+/* A4 Resume */
+.resume{
+    width:100%;
+    max-width:210mm;
+    min-height:297mm;
+    padding:15mm;
+    background:white;
+    box-shadow:0 0 12px rgba(0,0,0,.3);
+}
+
+.name{
+    font-size:clamp(26px,4vw,36px);
+    font-weight:bold;
+    text-align:center;
+}
+
+.address{
+    text-align:center;
+    font-size:clamp(14px,2vw,18px);
+}
+
+.contact{
+    text-align:center;
+    font-size:11pt;
+}
+
+.contact a{
+    color:#0000EE;
+}
+
+.row{
+    display:flex;
+    justify-content:space-between;
+}
+
+.skills{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    column-gap: 25px;
+    margin-top: 5px;
+}
+
+.skills ul{
+    margin: 0;
+    padding-left: 18px;
+}
+
+.skills li{
+    margin-bottom: 4px;
+    font-size: 15px;
+}
+
+ul{
+
+margin-top:2px;
+
+padding-left:18px;
+
+}
+
+li{
+
+margin-bottom:2px;
+
+}
+
+a{
+
+color:black;
+
+text-decoration:underline;
+
+}
+
+/* Print Settings */
+@page{
+    size:A4;
+    margin:0;
+}
+
+@media print{
+    body{
+        background:white;
+        padding:0;
+    }
+
+    .resume{
+        box-shadow:none;
+        margin:0;
+        width:210mm;
+        min-height:297mm;
+    }
+}
+
+@media (max-width:768px){
+
+body{
+
+padding:10px;
+
+}
+
+.resume{
+
+padding:20px;
+
+}
+
+table{
+
+width:100%;
+
+}
+
+.name{
+
+font-size:30px;
+
+}
+
+.address{
+
+font-size:16px;
+
+}
+
+}
